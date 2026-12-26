@@ -150,7 +150,8 @@ th{color:var(--sub);font-weight:500}
 .g-dots i{width:8px;height:8px;border-radius:50%;background:rgba(255,255,255,.18);transition:.3s}
 .g-dots i.on{background:var(--gold);width:22px;border-radius:4px}
 .g-promise{border:1px solid rgba(255,125,147,.4);border-radius:12px;padding:10px 12px;font-size:.9rem;text-align:left;line-height:1.8}
-@media (min-width:1000px){.h-btns{justify-content:flex-end}}
+/* PC: 버튼을 두 줄(엔진 바로가기 / 도구)로 묶어 설렘 지수 칸이 눌리지 않게 한다 */
+@media (min-width:1000px){.h-btns{justify-content:flex-end;max-width:380px;gap:8px 6px}}
 
 /* v0.7: 알림 띠 · 말풍선 */
 #askModal{z-index:30}                 /* 확인 창은 설정·보관함 창보다 항상 위 */
@@ -203,7 +204,7 @@ html.bigtext .slip-grid span{font-size:.72rem}
     <div class="h-title"><span class="badge" id="roundBadge">제 ----회</span><h1>일주일의 설렘</h1><div class="muted h-sub">15가지 렌즈로 고른 세상에 하나뿐인 번호, 부담 없이 설레는 일주일</div></div>
     <div class="h-count"><div class="count" id="countdown">--</div><div class="muted" id="countSub">토요일 20:35 추첨까지</div></div>
     <div class="h-meter"><div class="meter"><i id="thrill" style="width:0"></i></div><div class="muted">설렘 지수 <span id="thrillPct">0</span>% · 이번 주 예산 남음 <b id="budgetLeft">-</b></div></div>
-    <div class="h-btns"><button class="gear prec" id="precBtn" aria-label="정밀 엔진 열기 (v1.2 원본 점수, 인기도 미사용)" onclick="location.href='precision/'">🏛️ 정밀 엔진<span class="prec-tag">NEW</span></button><button class="ghost gear" id="bigBtn" aria-pressed="false" aria-label="글씨 크게 보기">가<small>+</small> 큰 글씨</button><button class="ghost gear" id="shareBtn" aria-label="앱 공유하기">📤 공유</button><button class="ghost gear" id="helpBtn" aria-label="사용법 보기">❓ 사용법</button><button class="ghost gear" id="gearBtn" aria-label="설정 열기">⚙️ 설정</button></div>
+    <div class="h-btns"><button class="gear prec" id="v21Btn" aria-label="번호 뽑기 v2.1 열기 (회차별로 모으고 당첨 확인)" onclick="location.href='v21/'">🎯 번호 뽑기 v2.1<span class="prec-tag">NEW</span></button><button class="gear prec" id="precBtn" aria-label="정밀 엔진 열기 (v1.2 원본 점수, 인기도 미사용)" onclick="location.href='precision/'">🏛️ 정밀 엔진</button><button class="ghost gear" id="bigBtn" aria-pressed="false" aria-label="글씨 크게 보기">가<small>+</small> 큰 글씨</button><button class="ghost gear" id="shareBtn" aria-label="앱 공유하기">📤 공유</button><button class="ghost gear" id="helpBtn" aria-label="사용법 보기">❓ 사용법</button><button class="ghost gear" id="gearBtn" aria-label="설정 열기">⚙️ 설정</button></div>
   </section>
 
   <!-- ② 요일 타임라인 -->

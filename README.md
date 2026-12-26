@@ -108,7 +108,7 @@ precision/src/build.py      빌드: python3 build.py (precision/src 폴더에서
 
 주소: https://kkbhong71.github.io/weekly-seollem/v21/
 
-번호를 뽑아 회차별로 모으고 당첨을 확인하는 독립 페이지예요. 파이썬 원본 v2.1과 같은 당첨번호·문구·설정이면 같은 번호가 나옵니다.
+번호를 뽑아 회차별로 모으고 당첨을 확인하는 독립 페이지예요(본관 상단 **🎯 번호 뽑기 v2.1** 버튼). 파이썬 원본 v2.1과 같은 당첨번호·문구·설정이면 같은 번호가 나옵니다.
 
 - 당첨번호: `data/new_XXXX.csv`를 자동으로 받고, 파일을 끌어다 놓거나 직접 입력할 수도 있어요
 - 기록은 브라우저의 `lotto-integrated.v21`에 저장돼 다른 페이지와 섞이지 않아요

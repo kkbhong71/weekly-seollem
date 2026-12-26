@@ -22,6 +22,7 @@ h2{font-size:20px;line-height:1.35;margin:0 0 16px}
 h3{font-size:16px;margin:24px 0 8px}
 p{margin:0 0 12px}
 .brand{font-size:14px;font-weight:700;color:var(--main);margin:0 0 8px}
+.home{display:inline-flex;align-items:center;min-height:44px;margin-bottom:8px;color:var(--main);font-weight:600;text-decoration:none}.home:hover{text-decoration:underline}
 .sub{color:var(--sub);font-size:14px}
 .card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:24px;margin-top:16px}
 button,.filebtn{font:inherit;font-weight:600;min-height:44px;padding:8px 16px;border-radius:var(--r);border:1px solid var(--line);background:#fff;color:var(--ink);cursor:pointer}
@@ -117,6 +118,7 @@ footer strong{color:var(--ink)}
 <body>
 <div class="wrap">
   <header>
+    <a class="home" id="home" href="../" hidden>← 일주일의 설렘 첫 화면</a>
     <p class="brand">LOTTO INTEGRATED v2.1</p>
     <h1 id="title">로또 번호 뽑기</h1>
     <p>지난 당첨번호를 8가지 점수로 분석해 번호를 뽑고, 뽑은 번호를 회차별로 모아 당첨을 확인합니다.</p>
@@ -568,6 +570,7 @@ document.querySelector('.views').onclick = e => { const b = e.target.closest('bu
 /* ---------- 시작 ---------- */
 $('count').innerHTML = L.range(1, 11).map(i => `<option${i === 5 ? ' selected' : ''}>${i}</option>`).join('');
 { const o = S.opts; if (o.key) $('key').value = o.key; if (o.count) $('count').value = o.count; if (o.mode) $('form').mode.value = o.mode; $('pop').checked = !!o.pop; $('classic').checked = !!o.classic; if (o.seed) $('seed').value = o.seed; $('more').open = !!(o.pop || o.classic || o.seed); }
+$('home').hidden = !location.pathname.includes('/v21/') || location.protocol === 'file:';   // 내려받은 파일로 열었을 때는 돌아갈 첫 화면이 없다
 showData(); autoGrade(); fetchNewer();
 </script>
 </body>
