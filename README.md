@@ -104,6 +104,16 @@ precision/src/page.html     화면 템플릿
 precision/src/build.py      빌드: python3 build.py (precision/src 폴더에서)
 ```
 
+## LOTTO INTEGRATED v2.1 (`v21/`)
+
+주소: https://kkbhong71.github.io/weekly-seollem/v21/
+
+번호를 뽑아 회차별로 모으고 당첨을 확인하는 독립 페이지예요. 파이썬 원본 v2.1과 같은 당첨번호·문구·설정이면 같은 번호가 나옵니다.
+
+- 당첨번호: `data/new_XXXX.csv`를 자동으로 받고, 파일을 끌어다 놓거나 직접 입력할 수도 있어요
+- 기록은 브라우저의 `lotto-integrated.v21`에 저장돼 다른 페이지와 섞이지 않아요
+- 빌드: `v21/src` 폴더에서 `python3 build.py ../../data/new_1255.csv` → 만들어진 `index.html`을 `v21/`로 옮기기
+
 ## 면책
 
 로또 6/45의 1등 확률은 어떤 번호든 **8,145,060분의 1**이며, 이 앱의 어떤 렌즈도 당첨 확률을 높이지 않습니다. 인기 조합 회피는 당첨 시 나눠 가질 가능성을 줄이는 추정 모델일 뿐 수익을 보장하지 않습니다. 로또는 만 19세 이상만 구매할 수 있습니다.
